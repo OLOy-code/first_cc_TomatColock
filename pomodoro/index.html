@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 模式切换 -->
+    <div class="mode-tabs">
+      <button class="mode-tab active" data-mode="pomodoro">专注</button>
+      <button class="mode-tab" data-mode="shortBreak">短休息</button>
+      <button class="mode-tab" data-mode="longBreak">长休息</button>
+    </div>
+
+    <!-- 圆形计时器 -->
+    <div class="timer-wrap">
+      <svg class="timer-ring" viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="90" />
+        <circle class="ring-progress" cx="100" cy="100" r="90" />
+      </svg>
+      <div class="timer-display">
+        <span class="time" id="timeDisplay">25:00</span>
+      </div>
+    </div>
+
+    <!-- 控制按钮 -->
+    <div class="controls">
+      <button class="btn btn-start" id="startBtn">开始</button>
+      <button class="btn btn-reset" id="resetBtn">重置</button>
+    </div>
+
+    <!-- 完成计数 -->
+    <div class="counter">
+      <span class="counter-label">已完成</span>
+      <span class="counter-value" id="countDisplay">0</span>
+      <span class="counter-label">个番茄</span>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
